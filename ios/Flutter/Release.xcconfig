@@ -1,1 +1,4 @@
+cat > /Users/metrotoursrentacar/Documents/ai_travel_planner/ios/Flutter/Release.xcconfig << 'EOF'
+#include "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
 #include "Generated.xcconfig"
+EOF

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>369329309406-s5uf4p00gl77baaog54l6sgs9uv84p3s.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.369329309406-s5uf4p00gl77baaog54l6sgs9uv84p3s</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>369329309406-sebhrrh2b94okqggk3v7i9ralbsqmhsl.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyB2jf9qgwJOfVgQRNm5XZT37YhUMu0Ovvo</string>
+	<key>GCM_SENDER_ID</key>
+	<string>369329309406</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.sinethmikariyawasam.metrotravelapp</string>
+	<key>PROJECT_ID</key>
+	<string>metrotravelplanner</string>
+	<key>STORAGE_BUCKET</key>
+	<string>metrotravelplanner.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:369329309406:ios:ad54cdd0dbb2d68270e44f</string>
+</dict>
+</plist>
