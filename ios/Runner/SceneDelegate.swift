@@ -1,6 +1,5 @@
-import Flutter
 import UIKit
 
-class SceneDelegate: FlutterSceneDelegate {
-
+@objc class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+  var window: UIWindow?
 }
